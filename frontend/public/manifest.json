@@ -1,0 +1,15 @@
+{
+  "short_name": "CropSense",
+  "name": "CropSense  AI Crop Recommendation System",
+  "icons": [
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a5c38",
+  "background_color": "#ffffff"
+}

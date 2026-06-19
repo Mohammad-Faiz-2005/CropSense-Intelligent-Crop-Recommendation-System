@@ -1,0 +1,222 @@
+{
+  "common": {
+    "appName": "CropSense",
+    "tagline": "AI आधारित पीक शिफारस प्रणाली",
+    "loading": "लोड होत आहे...",
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "submit": "सबमिट करा",
+    "delete": "हटवा",
+    "edit": "संपादित करा",
+    "close": "बंद करा",
+    "back": "मागे",
+    "next": "पुढे",
+    "yes": "होय",
+    "no": "नाही",
+    "search": "शोधा",
+    "filter": "फिल्टर",
+    "download": "डाउनलोड करा",
+    "viewAll": "सर्व पहा",
+    "tryAgain": "पुन्हा प्रयत्न करा",
+    "noData": "डेटा उपलब्ध नाही"
+  },
+
+  "nav": {
+    "dashboard": "डॅशबोर्ड",
+    "soilInput": "नवीन तपासणी",
+    "history": "इतिहास",
+    "alerts": "सूचना",
+    "modelComparison": "मॉडेल तुलना",
+    "profile": "प्रोफाइल",
+    "logout": "लॉगआउट",
+    "admin": "एडमिन पॅनेल"
+  },
+
+  "landing": {
+    "heroTitle": "AI सह स्मार्ट शेती करा",
+    "heroSubtitle": "तुमच्या मातीच्या आरोग्यावर आणि सद्य हवामान स्थितीवर आधारित वैयक्तिक पीक शिफारसी मिळवा",
+    "getStarted": "सुरू करा",
+    "login": "लॉगिन",
+    "howItWorks": "हे कसे कार्य करते",
+    "step1Title": "मातीची मूल्ये प्रविष्ट करा",
+    "step1Desc": "तुमच्या माती आरोग्य कार्डावरून N, P, K आणि pH मूल्ये प्रविष्ट करा",
+    "step2Title": "स्वयंचलित हवामान माहिती",
+    "step2Desc": "आम्ही तुमच्या स्थानासाठी तापमान, आर्द्रता आणि पर्जन्यमान स्वयंचलितपणे मिळवतो",
+    "step3Title": "शिफारसी मिळवा",
+    "step3Desc": "खत मार्गदर्शनासह AI-आधारित पीक सूचना मिळवा",
+    "featuresTitle": "CropSense का?",
+    "feature1": "AI-आधारित पीक अंदाज",
+    "feature2": "रिअल-टाइम हवामान एकत्रीकरण",
+    "feature3": "खत शिफारसी",
+    "feature4": "बहुभाषिक समर्थन",
+    "feature5": "हवामान धोका सूचना",
+    "feature6": "डाउनलोड करण्यायोग्य PDF अहवाल"
+  },
+
+  "auth": {
+    "loginTitle": "पुन्हा स्वागत आहे",
+    "loginSubtitle": "तुमच्या शेत डॅशबोर्डमध्ये प्रवेश करण्यासाठी लॉगिन करा",
+    "registerTitle": "खाते तयार करा",
+    "registerSubtitle": "CropSense मध्ये सामील व्हा आणि हुशारीने शेती करा",
+    "name": "पूर्ण नाव",
+    "email": "ईमेल पत्ता",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्डची पुष्टी करा",
+    "location": "शहर / गाव",
+    "state": "राज्य",
+    "role": "मी आहे",
+    "farmer": "शेतकरी",
+    "admin": "एडमिन",
+    "noAccount": "खाते नाही?",
+    "haveAccount": "आधीपासूनच खाते आहे?",
+    "createAccount": "खाते तयार करा",
+    "loginButton": "लॉगिन करा",
+    "passwordMismatch": "पासवर्ड जुळत नाहीत",
+    "oldPassword": "जुना पासवर्ड",
+    "newPassword": "नवीन पासवर्ड",
+    "changePassword": "पासवर्ड बदला"
+  },
+
+  "dashboard": {
+    "welcome": "पुन्हा स्वागत आहे",
+    "totalScans": "एकूण तपासणी",
+    "avgSoilHealth": "सरासरी माती आरोग्य",
+    "latestScan": "नवीनतम तपासणी",
+    "newScan": "नवीन तपासणी सुरू करा",
+    "noScansYet": "तुम्ही अद्याप कोणतीही माती तपासणी केली नाही",
+    "startFirstScan": "तुमची पहिली तपासणी सुरू करा",
+    "recentAlerts": "अलीकडील सूचना",
+    "soilHealthTrend": "माती आरोग्य ट्रेंड"
+  },
+
+  "soilInput": {
+    "title": "माती आणि स्थान तपशील",
+    "subtitle": "तुमच्या माती आरोग्य कार्डावरून मूल्ये प्रविष्ट करा",
+    "nitrogen": "नायट्रोजन (N)",
+    "phosphorus": "फॉस्फरस (P)",
+    "potassium": "पोटॅशियम (K)",
+    "ph": "माती pH",
+    "location": "शहर किंवा गावाचे नाव",
+    "locationPlaceholder": "उदा. पुणे, नाशिक, नागपूर",
+    "fetchWeather": "हवामान मिळवा",
+    "weatherFetched": "हवामान डेटा यशस्वीरित्या मिळाला",
+    "currentWeather": "सध्याचे हवामान",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "rainfall": "पर्जन्यमान",
+    "submitButton": "पीक शिफारस मिळवा",
+    "mgPerKg": "मिग्रॅ/किग्रॅ",
+    "validationNitrogen": "नायट्रोजन 0-140 मिग्रॅ/किग्रॅ दरम्यान असावे",
+    "validationPh": "pH 0-14 दरम्यान असावे"
+  },
+
+  "cropResult": {
+    "title": "शिफारस केलेली पिके",
+    "subtitle": "तुमच्या माती आणि हवामान डेटावर आधारित",
+    "confidence": "विश्वास",
+    "season": "हंगाम",
+    "waterNeed": "पाण्याची गरज",
+    "growthDays": "वाढीचे दिवस",
+    "estProfit": "अंदाजे नफा",
+    "selectCrop": "हे पीक निवडा",
+    "viewFertilizer": "खत मार्गदर्शिका पहा",
+    "modelUsed": "वापरलेले मॉडेल",
+    "days": "दिवस"
+  },
+
+  "fertilizer": {
+    "title": "खत मार्गदर्शिका",
+    "subtitle": "तुमच्या निवडलेल्या पिकासाठी शिफारस केलेले खत",
+    "landSize": "जमिनीचा आकार (एकर)",
+    "fertilizerType": "खत प्रकार",
+    "urea": "युरिया",
+    "dap": "DAP",
+    "mop": "MOP",
+    "totalQuantity": "एकूण प्रमाण",
+    "estimatedCost": "अंदाजे खर्च",
+    "applyBefore": "पेरणीपूर्वी टाका",
+    "applyAfter": "पेरणीनंतर टाका",
+    "organicAlternative": "सेंद्रिय पर्याय",
+    "viewYield": "उत्पादन अंदाज पहा",
+    "acres": "एकर"
+  },
+
+  "yield": {
+    "title": "उत्पादन अंदाज",
+    "subtitle": "तुमच्या पिकासाठी अंदाजे उत्पादन",
+    "minYield": "किमान",
+    "avgYield": "सरासरी",
+    "maxYield": "कमाल",
+    "quintalsPerAcre": "क्विंटल/एकर",
+    "profitEstimate": "नफा अंदाज",
+    "generateReport": "PDF अहवाल तयार करा"
+  },
+
+  "alerts": {
+    "title": "हवामान सूचना",
+    "subtitle": "7-दिवसांच्या अंदाजावर आधारित शेती धोका सूचना",
+    "noAlerts": "सध्या कोणतीही सूचना नाही  सर्व ठीक आहे!",
+    "markAllRead": "सर्व वाचले म्हणून चिन्हांकित करा",
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "कमी",
+    "heavyRain": "जोरदार पाऊस सूचना",
+    "coldWave": "थंडीची लाट सूचना",
+    "heatWave": "उष्णतेची लाट सूचना",
+    "highHumidity": "उच्च आर्द्रता सूचना",
+    "drought": "दुष्काळ धोका सूचना",
+    "advice": "शिफारस केलेली कृती"
+  },
+
+  "history": {
+    "title": "तपासणी इतिहास",
+    "subtitle": "तुमच्या सर्व मागील माती तपासणी",
+    "noTests": "अद्याप कोणतीही माती तपासणी नोंदवली नाही",
+    "viewDetails": "तपशील पहा",
+    "soilHealth": "माती आरोग्य",
+    "location": "स्थान",
+    "date": "तारीख"
+  },
+
+  "report": {
+    "title": "PDF अहवाल",
+    "subtitle": "तुमचा संपूर्ण माती विश्लेषण अहवाल डाउनलोड करा",
+    "selectLanguage": "अहवाल भाषा निवडा",
+    "generateButton": "अहवाल तयार करा",
+    "downloadButton": "PDF डाउनलोड करा",
+    "bankNote": "हा अहवाल बँकेकडे पीक कर्जासाठी सादर केला जाऊ शकतो"
+  },
+
+  "modelComparison": {
+    "title": "ML मॉडेल तुलना",
+    "subtitle": "7 मशीन लर्निंग मॉडेलची कामगिरी तुलना",
+    "cropModels": "पीक अंदाज मॉडेल",
+    "fertilizerModels": "खत अंदाज मॉडेल",
+    "accuracy": "अचूकता",
+    "precision": "परिशुद्धता",
+    "recall": "रिकॉल",
+    "f1Score": "F1 स्कोअर",
+    "trainTime": "प्रशिक्षण वेळ",
+    "bestModel": "सर्वोत्तम मॉडेल",
+    "insights": "मुख्य अंतर्दृष्टी"
+  },
+
+  "admin": {
+    "title": "एडमिन डॅशबोर्ड",
+    "totalUsers": "एकूण वापरकर्ते",
+    "totalFarmers": "एकूण शेतकरी",
+    "totalScans": "एकूण तपासणी",
+    "scansToday": "आजच्या तपासणी",
+    "manageUsers": "वापरकर्ते व्यवस्थापित करा",
+    "block": "ब्लॉक करा",
+    "unblock": "अनब्लॉक करा",
+    "delete": "हटवा",
+    "mostRecommended": "सर्वाधिक शिफारस केलेले पीक",
+    "systemHealth": "सिस्टम आरोग्य"
+  },
+
+  "footer": {
+    "disclaimer": "शिफारसी AI द्वारे तयार केल्या आहेत. अंतिम निर्णयासाठी कृपया स्थानिक कृषी अधिकाऱ्याचा सल्ला घ्या.",
+    "rights": "© 2026 CropSense. भारतीय शेतकऱ्यांसाठी तयार केले."
+  }
+}

@@ -1,0 +1,38 @@
+#  Environment & Secrets 
+.env
+.env.local
+.env.production
+
+#  Python 
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+*.egg-info/
+
+#  ML Models & Generated Files 
+backend/ml_models/*.pkl
+backend/ml_models/comparison_results.json
+backend/reports/*.pdf
+backend/cropsense.log
+
+#  Node / React 
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+
+# IDE & OS Files 
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs 
+*.log
+npm-debug.log*
+
+#  Misc 
+.cache/

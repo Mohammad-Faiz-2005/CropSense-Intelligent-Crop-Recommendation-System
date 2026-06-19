@@ -1,0 +1,222 @@
+{
+  "common": {
+    "appName": "CropSense",
+    "tagline": "AI Powered Crop Recommendation System",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "yes": "Yes",
+    "no": "No",
+    "search": "Search",
+    "filter": "Filter",
+    "download": "Download",
+    "viewAll": "View All",
+    "tryAgain": "Try Again",
+    "noData": "No data available"
+  },
+
+  "nav": {
+    "dashboard": "Dashboard",
+    "soilInput": "New Scan",
+    "history": "History",
+    "alerts": "Alerts",
+    "modelComparison": "Model Comparison",
+    "profile": "Profile",
+    "logout": "Logout",
+    "admin": "Admin Panel"
+  },
+
+  "landing": {
+    "heroTitle": "Grow Smarter with AI",
+    "heroSubtitle": "Get personalized crop recommendations based on your soil health and real-time weather conditions",
+    "getStarted": "Get Started",
+    "login": "Login",
+    "howItWorks": "How It Works",
+    "step1Title": "Enter Soil Values",
+    "step1Desc": "Input your N, P, K and pH values from your Soil Health Card",
+    "step2Title": "Auto Weather Fetch",
+    "step2Desc": "We automatically fetch temperature, humidity & rainfall for your location",
+    "step3Title": "Get Recommendations",
+    "step3Desc": "Receive AI-powered crop suggestions with fertilizer guidance",
+    "featuresTitle": "Why CropSense?",
+    "feature1": "AI-Powered Crop Prediction",
+    "feature2": "Real-Time Weather Integration",
+    "feature3": "Fertilizer Recommendations",
+    "feature4": "Multilingual Support",
+    "feature5": "Weather Risk Alerts",
+    "feature6": "Downloadable PDF Reports"
+  },
+
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Login to access your farm dashboard",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Join CropSense and grow smarter",
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "location": "City / Village",
+    "state": "State",
+    "role": "I am a",
+    "farmer": "Farmer",
+    "admin": "Admin",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "createAccount": "Create Account",
+    "loginButton": "Login",
+    "passwordMismatch": "Passwords do not match",
+    "oldPassword": "Old Password",
+    "newPassword": "New Password",
+    "changePassword": "Change Password"
+  },
+
+  "dashboard": {
+    "welcome": "Welcome back",
+    "totalScans": "Total Scans",
+    "avgSoilHealth": "Avg Soil Health",
+    "latestScan": "Latest Scan",
+    "newScan": "Start New Scan",
+    "noScansYet": "You haven't done any soil scans yet",
+    "startFirstScan": "Start Your First Scan",
+    "recentAlerts": "Recent Alerts",
+    "soilHealthTrend": "Soil Health Trend"
+  },
+
+  "soilInput": {
+    "title": "Soil & Location Details",
+    "subtitle": "Enter values from your Soil Health Card",
+    "nitrogen": "Nitrogen (N)",
+    "phosphorus": "Phosphorus (P)",
+    "potassium": "Potassium (K)",
+    "ph": "Soil pH",
+    "location": "City or Village Name",
+    "locationPlaceholder": "e.g. Pune, Nashik, Nagpur",
+    "fetchWeather": "Fetch Weather",
+    "weatherFetched": "Weather data fetched successfully",
+    "currentWeather": "Current Weather",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "rainfall": "Rainfall",
+    "submitButton": "Get Crop Recommendation",
+    "mgPerKg": "mg/kg",
+    "validationNitrogen": "Nitrogen must be between 0-140 mg/kg",
+    "validationPh": "pH must be between 0-14"
+  },
+
+  "cropResult": {
+    "title": "Recommended Crops",
+    "subtitle": "Based on your soil and weather data",
+    "confidence": "Confidence",
+    "season": "Season",
+    "waterNeed": "Water Need",
+    "growthDays": "Growth Days",
+    "estProfit": "Est. Profit",
+    "selectCrop": "Select This Crop",
+    "viewFertilizer": "View Fertilizer Guide",
+    "modelUsed": "Model Used",
+    "days": "days"
+  },
+
+  "fertilizer": {
+    "title": "Fertilizer Guide",
+    "subtitle": "Recommended fertilizer for your selected crop",
+    "landSize": "Land Size (acres)",
+    "fertilizerType": "Fertilizer Type",
+    "urea": "Urea",
+    "dap": "DAP",
+    "mop": "MOP",
+    "totalQuantity": "Total Quantity",
+    "estimatedCost": "Estimated Cost",
+    "applyBefore": "Apply Before Sowing",
+    "applyAfter": "Apply After Sowing",
+    "organicAlternative": "Organic Alternative",
+    "viewYield": "View Yield Estimate",
+    "acres": "acres"
+  },
+
+  "yield": {
+    "title": "Yield Estimate",
+    "subtitle": "Expected harvest for your crop",
+    "minYield": "Minimum",
+    "avgYield": "Average",
+    "maxYield": "Maximum",
+    "quintalsPerAcre": "quintals/acre",
+    "profitEstimate": "Profit Estimate",
+    "generateReport": "Generate PDF Report"
+  },
+
+  "alerts": {
+    "title": "Weather Alerts",
+    "subtitle": "Farming risk alerts based on 7-day forecast",
+    "noAlerts": "No alerts at the moment  all clear!",
+    "markAllRead": "Mark All as Read",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "heavyRain": "Heavy Rain Warning",
+    "coldWave": "Cold Wave Warning",
+    "heatWave": "Heat Wave Warning",
+    "highHumidity": "High Humidity Warning",
+    "drought": "Drought Risk Warning",
+    "advice": "Recommended Action"
+  },
+
+  "history": {
+    "title": "Scan History",
+    "subtitle": "All your past soil tests",
+    "noTests": "No soil tests recorded yet",
+    "viewDetails": "View Details",
+    "soilHealth": "Soil Health",
+    "location": "Location",
+    "date": "Date"
+  },
+
+  "report": {
+    "title": "PDF Report",
+    "subtitle": "Download your complete soil analysis report",
+    "selectLanguage": "Select Report Language",
+    "generateButton": "Generate Report",
+    "downloadButton": "Download PDF",
+    "bankNote": "This report can be submitted to banks for crop loan applications"
+  },
+
+  "modelComparison": {
+    "title": "ML Model Comparison",
+    "subtitle": "Performance comparison of 7 machine learning models",
+    "cropModels": "Crop Prediction Models",
+    "fertilizerModels": "Fertilizer Prediction Models",
+    "accuracy": "Accuracy",
+    "precision": "Precision",
+    "recall": "Recall",
+    "f1Score": "F1 Score",
+    "trainTime": "Train Time",
+    "bestModel": "Best Model",
+    "insights": "Key Insights"
+  },
+
+  "admin": {
+    "title": "Admin Dashboard",
+    "totalUsers": "Total Users",
+    "totalFarmers": "Total Farmers",
+    "totalScans": "Total Scans",
+    "scansToday": "Scans Today",
+    "manageUsers": "Manage Users",
+    "block": "Block",
+    "unblock": "Unblock",
+    "delete": "Delete",
+    "mostRecommended": "Most Recommended Crop",
+    "systemHealth": "System Health"
+  },
+
+  "footer": {
+    "disclaimer": "Recommendations are AI-generated. Please consult a local agriculture officer for final decisions.",
+    "rights": "© 2026 CropSense. Built for Indian farmers."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "common": {
+    "appName": "CropSense",
+    "tagline": "AI आधारित फसल सिफारिश प्रणाली",
+    "loading": "लोड हो रहा है...",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "submit": "जमा करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "close": "बंद करें",
+    "back": "पीछे",
+    "next": "आगे",
+    "yes": "हाँ",
+    "no": "नहीं",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "download": "डाउनलोड करें",
+    "viewAll": "सभी देखें",
+    "tryAgain": "पुनः प्रयास करें",
+    "noData": "कोई डेटा उपलब्ध नहीं"
+  },
+
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "soilInput": "नई जांच",
+    "history": "इतिहास",
+    "alerts": "चेतावनियाँ",
+    "modelComparison": "मॉडल तुलना",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉगआउट",
+    "admin": "एडमिन पैनल"
+  },
+
+  "landing": {
+    "heroTitle": "AI के साथ स्मार्ट खेती करें",
+    "heroSubtitle": "अपनी मिट्टी के स्वास्थ्य और वास्तविक समय मौसम की स्थिति के आधार पर व्यक्तिगत फसल सिफारिशें प्राप्त करें",
+    "getStarted": "शुरू करें",
+    "login": "लॉगिन",
+    "howItWorks": "यह कैसे काम करता है",
+    "step1Title": "मिट्टी के मान दर्ज करें",
+    "step1Desc": "अपने मृदा स्वास्थ्य कार्ड से N, P, K और pH मान दर्ज करें",
+    "step2Title": "स्वचालित मौसम जानकारी",
+    "step2Desc": "हम आपके स्थान के लिए तापमान, आर्द्रता और वर्षा स्वचालित रूप से प्राप्त करते हैं",
+    "step3Title": "सिफारिशें प्राप्त करें",
+    "step3Desc": "उर्वरक मार्गदर्शन के साथ AI-संचालित फसल सुझाव प्राप्त करें",
+    "featuresTitle": "CropSense क्यों?",
+    "feature1": "AI-संचालित फसल भविष्यवाणी",
+    "feature2": "वास्तविक समय मौसम एकीकरण",
+    "feature3": "उर्वरक सिफारिशें",
+    "feature4": "बहुभाषी समर्थन",
+    "feature5": "मौसम जोखिम चेतावनियाँ",
+    "feature6": "डाउनलोड योग्य PDF रिपोर्ट"
+  },
+
+  "auth": {
+    "loginTitle": "वापसी पर स्वागत है",
+    "loginSubtitle": "अपने फार्म डैशबोर्ड तक पहुंचने के लिए लॉगिन करें",
+    "registerTitle": "खाता बनाएं",
+    "registerSubtitle": "CropSense से जुड़ें और स्मार्ट तरीके से खेती करें",
+    "name": "पूरा नाम",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "location": "शहर / गाँव",
+    "state": "राज्य",
+    "role": "मैं हूँ",
+    "farmer": "किसान",
+    "admin": "एडमिन",
+    "noAccount": "खाता नहीं है?",
+    "haveAccount": "पहले से खाता है?",
+    "createAccount": "खाता बनाएं",
+    "loginButton": "लॉगिन करें",
+    "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+    "oldPassword": "पुराना पासवर्ड",
+    "newPassword": "नया पासवर्ड",
+    "changePassword": "पासवर्ड बदलें"
+  },
+
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत है",
+    "totalScans": "कुल जांच",
+    "avgSoilHealth": "औसत मृदा स्वास्थ्य",
+    "latestScan": "नवीनतम जांच",
+    "newScan": "नई जांच शुरू करें",
+    "noScansYet": "आपने अभी तक कोई मिट्टी जांच नहीं की है",
+    "startFirstScan": "अपनी पहली जांच शुरू करें",
+    "recentAlerts": "हाल की चेतावनियाँ",
+    "soilHealthTrend": "मृदा स्वास्थ्य रुझान"
+  },
+
+  "soilInput": {
+    "title": "मिट्टी और स्थान विवरण",
+    "subtitle": "अपने मृदा स्वास्थ्य कार्ड से मान दर्ज करें",
+    "nitrogen": "नाइट्रोजन (N)",
+    "phosphorus": "फास्फोरस (P)",
+    "potassium": "पोटेशियम (K)",
+    "ph": "मिट्टी pH",
+    "location": "शहर या गाँव का नाम",
+    "locationPlaceholder": "उदा. पुणे, नासिक, नागपुर",
+    "fetchWeather": "मौसम प्राप्त करें",
+    "weatherFetched": "मौसम डेटा सफलतापूर्वक प्राप्त किया गया",
+    "currentWeather": "वर्तमान मौसम",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "rainfall": "वर्षा",
+    "submitButton": "फसल सिफारिश प्राप्त करें",
+    "mgPerKg": "मिग्रा/किग्रा",
+    "validationNitrogen": "नाइट्रोजन 0-140 मिग्रा/किग्रा के बीच होना चाहिए",
+    "validationPh": "pH 0-14 के बीच होना चाहिए"
+  },
+
+  "cropResult": {
+    "title": "सुझाई गई फसलें",
+    "subtitle": "आपकी मिट्टी और मौसम डेटा के आधार पर",
+    "confidence": "विश्वास",
+    "season": "मौसम",
+    "waterNeed": "पानी की जरूरत",
+    "growthDays": "विकास के दिन",
+    "estProfit": "अनुमानित लाभ",
+    "selectCrop": "यह फसल चुनें",
+    "viewFertilizer": "उर्वरक मार्गदर्शिका देखें",
+    "modelUsed": "उपयोग किया गया मॉडल",
+    "days": "दिन"
+  },
+
+  "fertilizer": {
+    "title": "उर्वरक मार्गदर्शिका",
+    "subtitle": "आपकी चुनी हुई फसल के लिए सुझाया गया उर्वरक",
+    "landSize": "भूमि का आकार (एकड़)",
+    "fertilizerType": "उर्वरक प्रकार",
+    "urea": "यूरिया",
+    "dap": "DAP",
+    "mop": "MOP",
+    "totalQuantity": "कुल मात्रा",
+    "estimatedCost": "अनुमानित लागत",
+    "applyBefore": "बुवाई से पहले डालें",
+    "applyAfter": "बुवाई के बाद डालें",
+    "organicAlternative": "जैविक विकल्प",
+    "viewYield": "उपज अनुमान देखें",
+    "acres": "एकड़"
+  },
+
+  "yield": {
+    "title": "उपज अनुमान",
+    "subtitle": "आपकी फसल के लिए अनुमानित उत्पादन",
+    "minYield": "न्यूनतम",
+    "avgYield": "औसत",
+    "maxYield": "अधिकतम",
+    "quintalsPerAcre": "क्विंटल/एकड़",
+    "profitEstimate": "लाभ अनुमान",
+    "generateReport": "PDF रिपोर्ट बनाएं"
+  },
+
+  "alerts": {
+    "title": "मौसम चेतावनियाँ",
+    "subtitle": "7-दिन के पूर्वानुमान के आधार पर खेती जोखिम चेतावनियाँ",
+    "noAlerts": "इस समय कोई चेतावनी नहीं  सब ठीक है!",
+    "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "निम्न",
+    "heavyRain": "भारी वर्षा चेतावनी",
+    "coldWave": "शीत लहर चेतावनी",
+    "heatWave": "गर्मी की लहर चेतावनी",
+    "highHumidity": "उच्च आर्द्रता चेतावनी",
+    "drought": "सूखा जोखिम चेतावनी",
+    "advice": "सुझाई गई कार्रवाई"
+  },
+
+  "history": {
+    "title": "जांच इतिहास",
+    "subtitle": "आपकी सभी पिछली मिट्टी जांच",
+    "noTests": "अभी तक कोई मिट्टी जांच दर्ज नहीं की गई",
+    "viewDetails": "विवरण देखें",
+    "soilHealth": "मृदा स्वास्थ्य",
+    "location": "स्थान",
+    "date": "तारीख"
+  },
+
+  "report": {
+    "title": "PDF रिपोर्ट",
+    "subtitle": "अपनी पूरी मृदा विश्लेषण रिपोर्ट डाउनलोड करें",
+    "selectLanguage": "रिपोर्ट भाषा चुनें",
+    "generateButton": "रिपोर्ट बनाएं",
+    "downloadButton": "PDF डाउनलोड करें",
+    "bankNote": "यह रिपोर्ट बैंक से फसल ऋण के लिए जमा की जा सकती है"
+  },
+
+  "modelComparison": {
+    "title": "ML मॉडल तुलना",
+    "subtitle": "7 मशीन लर्निंग मॉडल का प्रदर्शन तुलना",
+    "cropModels": "फसल भविष्यवाणी मॉडल",
+    "fertilizerModels": "उर्वरक भविष्यवाणी मॉडल",
+    "accuracy": "सटीकता",
+    "precision": "परिशुद्धता",
+    "recall": "रिकॉल",
+    "f1Score": "F1 स्कोर",
+    "trainTime": "प्रशिक्षण समय",
+    "bestModel": "सर्वश्रेष्ठ मॉडल",
+    "insights": "मुख्य जानकारियाँ"
+  },
+
+  "admin": {
+    "title": "एडमिन डैशबोर्ड",
+    "totalUsers": "कुल उपयोगकर्ता",
+    "totalFarmers": "कुल किसान",
+    "totalScans": "कुल जांच",
+    "scansToday": "आज की जांच",
+    "manageUsers": "उपयोगकर्ता प्रबंधित करें",
+    "block": "ब्लॉक करें",
+    "unblock": "अनब्लॉक करें",
+    "delete": "हटाएं",
+    "mostRecommended": "सबसे अधिक सुझाई गई फसल",
+    "systemHealth": "सिस्टम स्वास्थ्य"
+  },
+
+  "footer": {
+    "disclaimer": "सिफारिशें AI द्वारा तैयार की गई हैं। अंतिम निर्णय के लिए कृपया स्थानीय कृषि अधिकारी से सलाह लें।",
+    "rights": "© 2026 CropSense. भारतीय किसानों के लिए बनाया गया।"
+  }
+}

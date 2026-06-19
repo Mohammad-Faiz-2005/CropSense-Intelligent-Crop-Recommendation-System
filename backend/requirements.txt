@@ -1,0 +1,39 @@
+#  Web Framework 
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+
+#  Database 
+pymongo==4.6.1
+dnspython==2.4.2
+
+#  Authentication 
+python-jose[cryptography]==3.3.0
+bcrypt==4.1.2
+passlib[bcrypt]==1.7.4
+
+#  Environment Variables 
+python-dotenv==1.0.0
+
+#  HTTP Requests 
+httpx==0.26.0
+requests==2.31.0
+
+#  Machine Learning 
+scikit-learn==1.4.0
+xgboost==2.0.3
+pandas==2.1.4
+numpy==1.26.3
+
+#  PDF Generation 
+reportlab==4.0.9
+
+#  Data Validation 
+pydantic==2.5.3
+email-validator==2.1.0
+
+#  Background Tasks 
+apscheduler==3.10.4
+
+#  CORS 
+starlette==0.35.1
